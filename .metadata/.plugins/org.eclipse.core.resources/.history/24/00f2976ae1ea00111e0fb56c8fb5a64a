@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <meta charset="UTF-8">
+	    <title>Login</title>
+	    <script src  = "https://cdn.tailwindcss.com"></script>
+	</head>
+	<body class="bg-gray">
+	
+	    <h1>Login</h1>
+	    
+	    <!-- Container -->
+	    <div class="flex" min-h-screen items-center justify-center>
+	    	hello
+	    </div>
+	
+	    <form action="login" method="post">
+	        <label>Email:</label>
+	        <input type="email" id="email" name="email" required/>
+	        <br><br>
+	
+	        <label>Password:</label>
+	        <input type="password" id="password" name="password" required/>
+	        <br><br>
+	
+	        <button type="submit">Log in</button>
+	    </form>
+	
+	    <p>
+	        Don't have an account?
+	        <a href="register.html">Register</a>
+	    </p>
+	
+	</body>
+</html>

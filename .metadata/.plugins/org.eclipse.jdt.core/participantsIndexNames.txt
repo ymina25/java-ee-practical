@@ -1,0 +1,7 @@
+INDEX VERSION 1.134
+D:\apps\Softwares\eclipse-workspace26-3\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3863661769.index
+\javaee-username\WEB-INF\src
+D:\apps\Softwares\eclipse-workspace26-3\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1950809600.index
+\nov21\WEB-INF\src
+D:\apps\Softwares\eclipse-workspace26-3\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1912799555.index
+\javaee-username\WEB-INF\src
